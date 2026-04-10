@@ -1,39 +1,95 @@
 ## Hi there 👋
 
-<!--
-**anjali973/anjali973** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Typing Animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=0A66C2&size=25&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Power+BI;Turning+Data+into+Insights" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-I'm Anjali
+# 👋 Hi, I'm Anjali  
+🎯 Aspiring **Data Analyst** passionate about transforming data into actionable insights.
 
-Aspiring Data Analyst passionate about turning raw data into meaningful insights.
-I enjoy working with data, finding patterns, and building dashboards that support decision-making.
+---
 
-🚀 About Me
-🎓 Fresher in Data Analytics
-📊 Skilled in analyzing and visualizing data
-💡 Interested in business insights & problem solving
-📚 Currently learning advanced analytics & real-world projects
-🛠️ Skills
-📌 Programming & Tools
-Python (Pandas, NumPy)
-SQL
-Excel
-📊 Data Visualization
-Power BI
-Matplotlib & Seaborn
-📂 Other Skills
-Data Cleaning
-Data Analysis
-Dashboard Creation
-Basic Statistics
+## 🚀 About Me
+- 📊 Data Analyst Fresher  
+- 🐍 Skilled in Python, SQL, Excel  
+- 📈 Love working with data & dashboards  
+- 📚 Currently learning Power BI & advanced analytics  
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Languages & Tools
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=database&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+
+### 📊 Data Visualization
+![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+
+---
+
+## 📁 Projects
+
+### 🔹 📊 Sales Data Analysis
+- Cleaned & analyzed sales data using Python (Pandas)
+- Found trends and revenue insights
+- Created visualizations
+
+🔗 [View Project](https://github.com/YOUR_USERNAME/project-link)
+
+---
+
+### 🔹 📈 Power BI Dashboard
+- Built interactive dashboard
+- Visualized KPIs and trends
+
+🔗 [View Project](https://github.com/YOUR_USERNAME/project-link)
+
+---
+
+### 🔹 🗄️ SQL Analysis
+- Wrote queries for data extraction & analysis
+- Used joins, aggregations, filtering
+
+🔗 [View Project](https://github.com/YOUR_USERNAME/project-link)
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact" />
+</p>
+
+---
+
+## 📚 Currently Learning
+- Advanced SQL  
+- Power BI dashboards  
+- Data storytelling  
+- Real-world case studies  
+
+---
+
+## 📫 Connect With Me
+- 💼 LinkedIn: https://linkedin.com/in/YOUR_PROFILE  
+- 📧 Email: your_email@example.com  
+
+---
+
+## ⭐ Fun Fact
+💡 "Without data, you're just another person with an opinion."
+
+---
+
+⭐ *Thanks for visiting my profile!*
